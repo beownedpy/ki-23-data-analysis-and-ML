@@ -1,0 +1,56 @@
+[
+  {
+    "witness": "студентка Гнатюк",
+    "saw_suspect_id": "S03",
+    "room": "Вітражна",
+    "hour": 19
+  },
+  {
+    "witness": "волонтер Сидір",
+    "saw_suspect_id": "S04",
+    "room": "Бароко",
+    "hour": 20
+  },
+  {
+    "witness": "водій Юрченко",
+    "saw_suspect_id": "S05",
+    "room": "Бароко",
+    "hour": 11
+  },
+  {
+    "witness": "турист Новак",
+    "saw_suspect_id": "S08",
+    "room": "Єгипетська",
+    "hour": 10
+  },
+  {
+    "witness": "водій Юрченко",
+    "saw_suspect_id": "S08",
+    "room": "Антична",
+    "hour": 19
+  },
+  {
+    "witness": "турист Новак",
+    "saw_suspect_id": "S09",
+    "room": "Вітражна",
+    "hour": 13
+  },
+  {
+    "witness": "студентка Гнатюк",
+    "saw_suspect_id": "S10",
+    "room": "Бароко",
+    "hour": 10
+  },
+  {
+    "witness": "водій Юрченко",
+    "saw_suspect_id": "X01",
+    "room": "Вітражна",
+    "hour": 20
+  },
+  {
+    "witness": "турист Новак",
+    "saw_suspect_id": "X02",
+    "room": "Гобеленова",
+    "hour": 17
+  }
+]

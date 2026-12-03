@@ -1,0 +1,26 @@
+[
+  {
+    "suspect_id": "S02",
+    "confirmed_by": "вахтер Петренко"
+  },
+  {
+    "suspect_id": "S03",
+    "confirmed_by": "студентка Гнатюк"
+  },
+  {
+    "suspect_id": "S04",
+    "confirmed_by": "турист Новак"
+  },
+  {
+    "suspect_id": "S05",
+    "confirmed_by": "водій Юрченко"
+  },
+  {
+    "suspect_id": "S06",
+    "confirmed_by": "вахтер Петренко"
+  },
+  {
+    "suspect_id": "S07",
+    "confirmed_by": "волонтер Сидір"
+  }
+]
